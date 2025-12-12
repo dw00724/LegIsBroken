@@ -54,3 +54,6 @@
 - [ ] 전체적인 맵/환경 그래픽 리소스 제작
 - [ ] UI/UX 디자인 리소스 제작
 - [ ] 캐릭터 및 오브젝트 모델링/애니메이션
+
+- [ ] 자동차 에셋 = https://assetstore.unity.com/packages/3d/vehicles/land/free-pickup-273052
+- [ ] 도로 에셋 = https://assetstore.unity.com/packages/3d/environments/roadways/low-poly-road-pack-67288
